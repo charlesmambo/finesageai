@@ -1,0 +1,1 @@
+export { WealthCalculator } from './WealthCalculator';
